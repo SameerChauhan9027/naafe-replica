@@ -101,3 +101,20 @@ contactForm.addEventListener('submit', function (event) {
         contactForm.reset();
     }
 });
+
+// ----- Fade-in on scroll -----
+const revealItems = document.querySelectorAll('section:not(.hero)');
+
+const revealObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.1 });
+
+revealItems.forEach(function (item) {
+    item.classList.add('reveal');
+    revealObserver.observe(item);
+});
