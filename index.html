@@ -418,6 +418,75 @@
         </div>
     </div>
 </section>
+
+<section class="contact" id="contact">
+    <div class="contact-info">
+        <p class="section-tag">Contact</p>
+        <h2 class="section-title">Book a consultation</h2>
+        <p class="section-sub">
+          Tell us about your security setup, and we'll show you how our platform can help your team.
+        </p>
+        <p class="contact-mail">hello@example.com</p>
+    </div>
+
+    <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Your name">
+            <span class="error-msg" id="nameError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Work email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com">
+            <span class="error-msg" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" placeholder="Company name (optional)">
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="How can we help?"></textarea>
+            <span class="error-msg" id="messageError"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send request</button>
+        <p class="form-success" id="formSuccess"></p>
+    </form>
+</section>
+
+<footer class="footer">
+    <div class="footer-top">
+        <div class="footer-brand">
+            <a href="#home" class="logo">Naafe</a>
+            <p>AI-powered security tools that help teams find threats early and respond faster.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Product</h4>
+            <a href="#products">Security monitoring</a>
+            <a href="#orchestration">Response playbooks</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="#transformations">AI Transformation</a>
+            <a href="#industries">Industries</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Company</h4>
+            <a href="#why-us">Why us</a>
+            <a href="blog.html">Blog</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <p class="footer-bottom">&copy; 2026 Naafe replica. A practice project with sample content.</p>
+</footer>
     <script src="js/script.js"></script>
 </body>
 </html>
